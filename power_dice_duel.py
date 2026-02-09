@@ -1,6 +1,33 @@
+# ⚡️==========================================⚡️
+#              🎮 POWER DICE DUEL 🎲
+# ⚡️==========================================⚡️
 
+# 🧩 OVERVIEW
+# Two players roll dice to collect “power points.”
+# Each round, they can choose to attack or defend.
 
-#   🎮 POWER DICE DUEL 🎲
+# 🎲 RULES
+# • Each player starts with 💖 10 health points (HP).
+# • On their turn, they roll a dice 🎲 (1–6):
+#   🔹 If they choose "attack", they deal that much damage to the opponent.
+#   🔹 If they choose "defend", they recover half the roll (rounded down).
+# • First to reduce the opponent’s HP to 💀 0 wins!
+
+# ⚠️ EDGE CASES
+# • Ties 🤝 are possible if both reach 0 HP on the same turn.
+# • Invalid input (not “attack” or “defend”) makes the player skip a turn.
+
+# 💡 STRATEGY TIP
+# It mixes 🎯 luck (dice) with 🧠 strategy (attack or defend).
+
+# 🧩 END OF THE GAME
+# • After the round ends, players can choose another round.
+# • Typing "yes" starts a new one; typing "no" exits.
+# • The game then displays stats:
+#     🔸 Total rounds played
+#     🔸 Number of wins per player
+#     🔸 The overall champion 🥇
+
 
 import random
 
